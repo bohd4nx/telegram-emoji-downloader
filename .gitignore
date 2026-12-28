@@ -1,58 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.session
+*.session-*
+
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual Environment
-venv/
 .venv/
-env/
-
-# Caches
+venv/
+*.egg-info/
+build/
+dist/
 .mypy_cache/
 .ruff_cache/
-
-# Environment variables
-.env
-.env.local
-.env.prod
-
-# Server access
-SERVER.md
-docker-compose.prod.yml
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Logs
 *.log
-logs/
 
-# OS
+# Editors and local files
 .DS_Store
-Thumbs.db
+.idea/
+.vscode/
+.claude/
+.playwright-mcp/
+SERVER.md
+SERVERS.md
+AGENTS.md
 
-# AI
-CLAUDE.md
-.claude
+# Project
+downloads/
+docker-compose.prod.yml
+logs/
